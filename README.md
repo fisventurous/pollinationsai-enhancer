@@ -1,3 +1,5 @@
+
+
 # Pollinations.ai Enhancer UserScript
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -8,7 +10,7 @@ Now listed in the [official Pollinations GitHub repository](https://github.com/p
 
 ## Features
 
-* Proper Markdown Rendering. Headings, lists, code blocks with syntax highlighting hint and copy button, inline code, blockquotes, bold/italics/strikethrough, horizontal rules.
+* Proper Markdown Rendering. Headings, lists, code blocks with syntax highlighting and copy button, inline code, blockquotes, bold/italics/strikethrough, horizontal rules.
 * Theme Toggle. Light and Dark mode switcher.
 * Adjustable Font Size on text pages. Make text bigger or smaller.
 * Link Previews. Hover over a link to see URL and domain.
